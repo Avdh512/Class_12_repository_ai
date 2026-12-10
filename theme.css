@@ -595,3 +595,22 @@ footer a{color:var(--yellow) !important;}
 }
 
 .hero-banner img.contain{object-fit:contain !important;background:var(--surface2) !important;padding:6px;}
+
+/* ---------- consistent line icons ---------- */
+.card .icon{
+  width:54px;height:54px;border-radius:16px;background:var(--yellow) !important;
+  border:2px solid var(--ink) !important;color:#141414 !important;
+  display:grid;place-items:center;margin-bottom:14px;font-size:0 !important;
+}
+.card .icon svg{width:26px;height:26px;stroke-width:2;color:#141414;}
+[data-theme="night"] .card .icon{background:var(--yellow) !important;border-color:var(--yellow) !important;}
+[data-theme="night"] .card .icon svg{color:#14082B;}
+
+/* ---------- base layout for shared components ---------- */
+.cards{display:grid !important;}
+.ig{display:grid !important;}
+.chips{display:flex !important;flex-wrap:wrap !important;}
+.opts{display:grid !important;grid-template-columns:1fr 1fr;}
+.comp{display:grid !important;grid-template-columns:1fr 1fr;}
+.steps{display:flex !important;flex-direction:column;}
+.card .icon span{font-size:26px;line-height:1;}

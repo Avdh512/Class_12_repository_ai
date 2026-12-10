@@ -389,10 +389,10 @@ footer span{color:var(--accent);}
   <p class="bd">Every digital image is made up of <strong>pixels</strong> (picture elements). Each pixel stores colour information as a number. Understanding this is the foundation of all Computer Vision.</p>
 
   <div class="cards">
-    <div class="card"><div class="icon">⬛</div><h4>Grayscale Image</h4><p>Each pixel is a single value from <strong>0 (black) to 255 (white)</strong>. A 100×100 grayscale image is a matrix of 10,000 numbers.</p></div>
-    <div class="card"><div class="icon">🎨</div><h4>Colour (RGB) Image</h4><p>Each pixel has <strong>3 values</strong> — Red, Green, Blue — each from 0–255. A 100×100 colour image = 30,000 numbers.</p></div>
-    <div class="card"><div class="icon">📐</div><h4>Resolution</h4><p>Width × Height in pixels. A Full HD image is <strong>1920×1080 = ~2 million pixels</strong>. Higher resolution = more data to process.</p></div>
-    <div class="card"><div class="icon">🔢</div><h4>Channels</h4><p>Grayscale has <strong>1 channel</strong>, RGB has <strong>3 channels</strong>. Some medical or satellite images have 4+ channels (e.g. infrared).</p></div>
+    <div class="card"><div class="icon"><span>⬛</span></div><h4>Grayscale Image</h4><p>Each pixel is a single value from <strong>0 (black) to 255 (white)</strong>. A 100×100 grayscale image is a matrix of 10,000 numbers.</p></div>
+    <div class="card"><div class="icon"><span>🎨</span></div><h4>Colour (RGB) Image</h4><p>Each pixel has <strong>3 values</strong> — Red, Green, Blue — each from 0–255. A 100×100 colour image = 30,000 numbers.</p></div>
+    <div class="card"><div class="icon"><span>📐</span></div><h4>Resolution</h4><p>Width × Height in pixels. A Full HD image is <strong>1920×1080 = ~2 million pixels</strong>. Higher resolution = more data to process.</p></div>
+    <div class="card"><div class="icon"><span>🔢</span></div><h4>Channels</h4><p>Grayscale has <strong>1 channel</strong>, RGB has <strong>3 channels</strong>. Some medical or satellite images have 4+ channels (e.g. infrared).</p></div>
   </div>
 
   <!-- Pixel Grid Demo (SVG) -->
@@ -506,12 +506,12 @@ footer span{color:var(--accent);}
   <p class="bd">Raw images are rarely ready for direct analysis. Pre-processing cleans and standardises the data before the model sees it. This step critically affects model accuracy.</p>
 
   <div class="cards">
-    <div class="card"><div class="icon">📏</div><h4>Resizing</h4><p>Neural networks require a fixed input size (e.g. 224×224). Images are resized to this dimension before feeding into the model.</p></div>
-    <div class="card"><div class="icon">📊</div><h4>Normalisation</h4><p>Pixel values (0–255) are scaled to a range like 0–1 or –1 to 1. This speeds up training and improves stability.</p></div>
-    <div class="card"><div class="icon">🌫️</div><h4>Noise Reduction</h4><p>Filters like <strong>Gaussian blur</strong> smooth out unwanted random variation (noise) that could mislead the model.</p></div>
-    <div class="card"><div class="icon">⬛</div><h4>Grayscale Conversion</h4><p>Some tasks don't need colour. Converting RGB → Grayscale reduces data from 3 channels to 1, cutting computation by 3×.</p></div>
-    <div class="card"><div class="icon">🔄</div><h4>Data Augmentation</h4><p>Training images are flipped, rotated, cropped, and colour-shifted to artificially expand the dataset and improve generalisation.</p></div>
-    <div class="card"><div class="icon">✂️</div><h4>Cropping / Padding</h4><p>Region of interest (ROI) cropping focuses on the relevant area. Padding adds border pixels to maintain size after processing.</p></div>
+    <div class="card"><div class="icon"><span>📐</span></div><h4>Resizing</h4><p>Neural networks require a fixed input size (e.g. 224×224). Images are resized to this dimension before feeding into the model.</p></div>
+    <div class="card"><div class="icon"><span>📊</span></div><h4>Normalisation</h4><p>Pixel values (0–255) are scaled to a range like 0–1 or –1 to 1. This speeds up training and improves stability.</p></div>
+    <div class="card"><div class="icon"><span>🌫️</span></div><h4>Noise Reduction</h4><p>Filters like <strong>Gaussian blur</strong> smooth out unwanted random variation (noise) that could mislead the model.</p></div>
+    <div class="card"><div class="icon"><span>⬛</span></div><h4>Grayscale Conversion</h4><p>Some tasks don't need colour. Converting RGB → Grayscale reduces data from 3 channels to 1, cutting computation by 3×.</p></div>
+    <div class="card"><div class="icon"><span>🔄</span></div><h4>Data Augmentation</h4><p>Training images are flipped, rotated, cropped, and colour-shifted to artificially expand the dataset and improve generalisation.</p></div>
+    <div class="card"><div class="icon"><span>✂️</span></div><h4>Cropping / Padding</h4><p>Region of interest (ROI) cropping focuses on the relevant area. Padding adds border pixels to maintain size after processing.</p></div>
   </div>
 
   <h3 class="sh">Step 2 — Feature Extraction</h3>
@@ -687,10 +687,10 @@ footer span{color:var(--accent);}
 
   <h3 class="sh">Healthcare & Medical Imaging</h3>
   <div class="cards">
-    <div class="card"><div class="icon">🩺</div><h4>Disease Detection</h4><p>CV models analyse X-rays, MRI scans, and CT images to detect cancer, diabetic retinopathy, pneumonia, and other conditions — often matching or exceeding radiologist accuracy.</p></div>
-    <div class="card"><div class="icon">🔬</div><h4>Pathology Analysis</h4><p>Microscope slide images are analysed to detect abnormal cells in tissue samples. CV automates what was previously manual, time-consuming work.</p></div>
-    <div class="card"><div class="icon">💊</div><h4>Surgery Assistance</h4><p>Robotic surgery systems use CV to guide surgical instruments with sub-millimetre precision during minimally invasive procedures.</p></div>
-    <div class="card"><div class="icon">👁️</div><h4>Eye Disease Screening</h4><p>Google's DeepMind trained a system on retinal scans to detect over 50 eye conditions from a single fundus photograph.</p></div>
+    <div class="card"><div class="icon"><span>🩺</span></div><h4>Disease Detection</h4><p>CV models analyse X-rays, MRI scans, and CT images to detect cancer, diabetic retinopathy, pneumonia, and other conditions — often matching or exceeding radiologist accuracy.</p></div>
+    <div class="card"><div class="icon"><span>🔬</span></div><h4>Pathology Analysis</h4><p>Microscope slide images are analysed to detect abnormal cells in tissue samples. CV automates what was previously manual, time-consuming work.</p></div>
+    <div class="card"><div class="icon"><span>💊</span></div><h4>Surgery Assistance</h4><p>Robotic surgery systems use CV to guide surgical instruments with sub-millimetre precision during minimally invasive procedures.</p></div>
+    <div class="card"><div class="icon"><span>👁️</span></div><h4>Eye Disease Screening</h4><p>Google's DeepMind trained a system on retinal scans to detect over 50 eye conditions from a single fundus photograph.</p></div>
   </div>
 
   <h3 class="sh">Autonomous Vehicles & Transport</h3>
@@ -772,10 +772,10 @@ footer span{color:var(--accent);}
 
   <h3 class="sh">Other Notable Applications</h3>
   <div class="cards">
-    <div class="card"><div class="icon">🎮</div><h4>Augmented Reality</h4><p>CV tracks the real world to overlay digital objects convincingly. Used in games (Pokémon Go), retail (virtual try-on), and industrial maintenance.</p></div>
-    <div class="card"><div class="icon">📱</div><h4>Social Media Filters</h4><p>Real-time facial landmark detection enables filters, face swaps, and effects on platforms like Snapchat, Instagram, and TikTok.</p></div>
-    <div class="card"><div class="icon">🤟</div><h4>Accessibility</h4><p>CV powers systems that describe scenes to visually impaired users, read text from images aloud, and translate sign language in real time.</p></div>
-    <div class="card"><div class="icon">🌍</div><h4>Environmental Monitoring</h4><p>Satellite imagery analysis tracks deforestation, glacier retreat, urban growth, flood extent, and illegal mining using CV at global scale.</p></div>
+    <div class="card"><div class="icon"><span>🎮</span></div><h4>Augmented Reality</h4><p>CV tracks the real world to overlay digital objects convincingly. Used in games (Pokémon Go), retail (virtual try-on), and industrial maintenance.</p></div>
+    <div class="card"><div class="icon"><span>📱</span></div><h4>Social Media Filters</h4><p>Real-time facial landmark detection enables filters, face swaps, and effects on platforms like Snapchat, Instagram, and TikTok.</p></div>
+    <div class="card"><div class="icon"><span>🤟</span></div><h4>Accessibility</h4><p>CV powers systems that describe scenes to visually impaired users, read text from images aloud, and translate sign language in real time.</p></div>
+    <div class="card"><div class="icon"><span>🌍</span></div><h4>Environmental Monitoring</h4><p>Satellite imagery analysis tracks deforestation, glacier retreat, urban growth, flood extent, and illegal mining using CV at global scale.</p></div>
   </div>
 </div>
 </section>
@@ -943,10 +943,10 @@ footer span{color:var(--accent);}
   <p class="bd">CV technologies can be misused by authoritarian governments to suppress political opposition, by stalkers to track victims, by criminals to commit identity fraud, or in autonomous weapons systems. The same technology that helps a doctor diagnose cancer can help a regime identify protesters.</p>
 
   <div class="cards">
-    <div class="card"><div class="icon">🚨</div><h4>Deepfakes</h4><p>CV-based generative models can superimpose faces onto videos convincingly. Used for disinformation, non-consensual intimate imagery, and political manipulation.</p></div>
-    <div class="card"><div class="icon">🎯</div><h4>Autonomous Weapons</h4><p>Lethal autonomous weapon systems (LAWS) using CV to identify and engage targets without human authorisation raise profound legal and moral questions.</p></div>
-    <div class="card"><div class="icon">🏃</div><h4>Gait Recognition</h4><p>Beyond faces, CV can identify people by their walking pattern from a distance — making physical disguise ineffective against surveillance.</p></div>
-    <div class="card"><div class="icon">💼</div><h4>Workplace Monitoring</h4><p>CV-based employee monitoring tracks keystrokes, eye movements, facial expressions, and time away from desk — raising serious workplace dignity concerns.</p></div>
+    <div class="card"><div class="icon"><span>🚨</span></div><h4>Deepfakes</h4><p>CV-based generative models can superimpose faces onto videos convincingly. Used for disinformation, non-consensual intimate imagery, and political manipulation.</p></div>
+    <div class="card"><div class="icon"><span>🎯</span></div><h4>Autonomous Weapons</h4><p>Lethal autonomous weapon systems (LAWS) using CV to identify and engage targets without human authorisation raise profound legal and moral questions.</p></div>
+    <div class="card"><div class="icon"><span>🏃</span></div><h4>Gait Recognition</h4><p>Beyond faces, CV can identify people by their walking pattern from a distance — making physical disguise ineffective against surveillance.</p></div>
+    <div class="card"><div class="icon"><span>💼</span></div><h4>Workplace Monitoring</h4><p>CV-based employee monitoring tracks keystrokes, eye movements, facial expressions, and time away from desk — raising serious workplace dignity concerns.</p></div>
   </div>
 
   <h4 class="ssh">5 — Accountability & Explainability</h4>

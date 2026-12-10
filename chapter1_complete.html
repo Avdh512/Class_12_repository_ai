@@ -331,10 +331,10 @@ footer span{color:var(--accent);}
   </div>
 
   <div class="cards">
-    <div class="card"><div class="icon">📦</div><h4>General-Purpose</h4><p>NumPy is a general-purpose array-processing package. It forms the foundation of almost every scientific library in Python.</p></div>
-    <div class="card"><div class="icon">⚡</div><h4>Speed</h4><p>NumPy arrays are 10–100× faster than Python lists for numerical tasks because of vectorized operations and contiguous memory storage.</p></div>
-    <div class="card"><div class="icon">📏</div><h4>Rank = Dimensions</h4><p>The number of dimensions of a NumPy array is called its <strong>rank</strong>. A 1D array has rank 1, a 2D matrix has rank 2.</p></div>
-    <div class="card"><div class="icon">🔢</div><h4>Homogeneous</h4><p>All elements in a NumPy array must be the <strong>same data type</strong>. This constraint is what enables fast computation.</p></div>
+    <div class="card"><div class="icon"><span>📦</span></div><h4>General-Purpose</h4><p>NumPy is a general-purpose array-processing package. It forms the foundation of almost every scientific library in Python.</p></div>
+    <div class="card"><div class="icon"><span>⚡</span></div><h4>Speed</h4><p>NumPy arrays are 10–100× faster than Python lists for numerical tasks because of vectorized operations and contiguous memory storage.</p></div>
+    <div class="card"><div class="icon"><span>📐</span></div><h4>Rank = Dimensions</h4><p>The number of dimensions of a NumPy array is called its <strong>rank</strong>. A 1D array has rank 1, a 2D matrix has rank 2.</p></div>
+    <div class="card"><div class="icon"><span>🔢</span></div><h4>Homogeneous</h4><p>All elements in a NumPy array must be the <strong>same data type</strong>. This constraint is what enables fast computation.</p></div>
   </div>
 
   <h3 class="sh">Creating NumPy Arrays</h3>
@@ -443,10 +443,10 @@ B = np.array([[<span class="nm">5</span>,<span class="nm">6</span>],[<span class
   </div>
 
   <div class="cards">
-    <div class="card"><div class="icon">📋</div><h4>Series</h4><p>A one-dimensional labelled array. Like a single column in a spreadsheet. Each element has an index (label).</p></div>
-    <div class="card"><div class="icon">📊</div><h4>DataFrame</h4><p>A two-dimensional labelled table with rows and columns — the most important Pandas structure. Like an Excel sheet.</p></div>
-    <div class="card"><div class="icon">🔗</div><h4>Built on NumPy</h4><p>Each column of a DataFrame is a NumPy array internally, so all NumPy performance benefits apply.</p></div>
-    <div class="card"><div class="icon">🤖</div><h4>AI Pipeline</h4><p>Pandas loads raw CSV data, cleans it, groups it, visualises it with Matplotlib, and feeds it to ML models.</p></div>
+    <div class="card"><div class="icon"><span>📋</span></div><h4>Series</h4><p>A one-dimensional labelled array. Like a single column in a spreadsheet. Each element has an index (label).</p></div>
+    <div class="card"><div class="icon"><span>📊</span></div><h4>DataFrame</h4><p>A two-dimensional labelled table with rows and columns — the most important Pandas structure. Like an Excel sheet.</p></div>
+    <div class="card"><div class="icon"><span>🔗</span></div><h4>Built on NumPy</h4><p>Each column of a DataFrame is a NumPy array internally, so all NumPy performance benefits apply.</p></div>
+    <div class="card"><div class="icon"><span>🤖</span></div><h4>AI Pipeline</h4><p>Pandas loads raw CSV data, cleans it, groups it, visualises it with Matplotlib, and feeds it to ML models.</p></div>
   </div>
 
   <!-- 1.1.2.1 Data Structures -->
@@ -697,9 +697,9 @@ df = pd.DataFrame(d)
   </div>
 
   <div class="cards">
-    <div class="card"><div class="icon">📥</div><h4>read_csv()</h4><p>Reads a CSV file from disk into a Pandas DataFrame. Accepts dozens of parameters for separators, headers, encodings, and more.</p></div>
-    <div class="card"><div class="icon">📤</div><h4>to_csv()</h4><p>Exports a Pandas DataFrame to a CSV file on disk. Control separator character, index column, and output path.</p></div>
-    <div class="card"><div class="icon">☁️</div><h4>Google Colab Steps</h4><p>Click folder icon → upload button (↑) → select CSV file → then run <code>pd.read_csv("file.csv")</code>.</p></div>
+    <div class="card"><div class="icon"><span>📥</span></div><h4>read_csv()</h4><p>Reads a CSV file from disk into a Pandas DataFrame. Accepts dozens of parameters for separators, headers, encodings, and more.</p></div>
+    <div class="card"><div class="icon"><span>📤</span></div><h4>to_csv()</h4><p>Exports a Pandas DataFrame to a CSV file on disk. Control separator character, index column, and output path.</p></div>
+    <div class="card"><div class="icon"><span>☁️</span></div><h4>Google Colab Steps</h4><p>Click folder icon → upload button (↑) → select CSV file → then run <code>pd.read_csv("file.csv")</code>.</p></div>
   </div>
 
   <h3 class="sh">1.2.1 — Importing a CSV File to a DataFrame</h3>
@@ -772,10 +772,10 @@ df.to_csv(<span class="st">"resultout.csv"</span>, index=<span class="nm">False<
   </div>
 
   <div class="cards">
-    <div class="card"><div class="icon">🔎</div><h4>isnull()</h4><p>Returns a boolean DataFrame — <strong>True</strong> where data is missing, <strong>False</strong> where data is present. Used to detect missing values.</p></div>
-    <div class="card"><div class="icon">🗑️</div><h4>dropna()</h4><p>Removes entire rows that contain at least one NaN. Reduces dataset size — use only when few rows are affected.</p></div>
-    <div class="card"><div class="icon">✏️</div><h4>fillna(num)</h4><p>Replaces all NaN values with a specified number. <code>fillna(0)</code> replaces with 0, <code>fillna(1)</code> replaces with 1.</p></div>
-    <div class="card"><div class="icon">📐</div><h4>Estimate with Mean</h4><p><code>fillna(df.mean())</code> replaces NaN with the column average — the most statistically sound strategy.</p></div>
+    <div class="card"><div class="icon"><span>🔍</span></div><h4>isnull()</h4><p>Returns a boolean DataFrame — <strong>True</strong> where data is missing, <strong>False</strong> where data is present. Used to detect missing values.</p></div>
+    <div class="card"><div class="icon"><span>🗑️</span></div><h4>dropna()</h4><p>Removes entire rows that contain at least one NaN. Reduces dataset size — use only when few rows are affected.</p></div>
+    <div class="card"><div class="icon"><span>✏️</span></div><h4>fillna(num)</h4><p>Replaces all NaN values with a specified number. <code>fillna(0)</code> replaces with 0, <code>fillna(1)</code> replaces with 1.</p></div>
+    <div class="card"><div class="icon"><span>📐</span></div><h4>Estimate with Mean</h4><p><code>fillna(df.mean())</code> replaces NaN with the column average — the most statistically sound strategy.</p></div>
   </div>
 
   <h3 class="sh">Checking Missing Values — isnull()</h3>
@@ -942,10 +942,10 @@ FillMean = marks.fillna(marks.mean())
   </div>
 
   <div class="cards">
-    <div class="card"><div class="icon">📦</div><h4>Built-in Datasets</h4><p>Scikit-learn ships with ready-to-use datasets inside <code>sklearn.datasets</code> — no CSV downloads needed. Just import and go.</p></div>
-    <div class="card"><div class="icon">📐</div><h4>Y = mX + c</h4><p>m is the slope (how much Y changes per unit of X) and c is the y-intercept. Linear Regression finds the best m and c.</p></div>
-    <div class="card"><div class="icon">🧠</div><h4>80 / 20 Split</h4><p>80% of data trains the model, 20% tests it on unseen data. Testing on training data gives falsely perfect results.</p></div>
-    <div class="card"><div class="icon">📉</div><h4>Evaluate with Metrics</h4><p>MAE, MSE, RMSE tell you the average error size. R² tells you how much of the variance is explained (closer to 1 = better).</p></div>
+    <div class="card"><div class="icon"><span>📦</span></div><h4>Built-in Datasets</h4><p>Scikit-learn ships with ready-to-use datasets inside <code>sklearn.datasets</code> — no CSV downloads needed. Just import and go.</p></div>
+    <div class="card"><div class="icon"><span>📐</span></div><h4>Y = mX + c</h4><p>m is the slope (how much Y changes per unit of X) and c is the y-intercept. Linear Regression finds the best m and c.</p></div>
+    <div class="card"><div class="icon"><span>🧠</span></div><h4>80 / 20 Split</h4><p>80% of data trains the model, 20% tests it on unseen data. Testing on training data gives falsely perfect results.</p></div>
+    <div class="card"><div class="icon"><span>📉</span></div><h4>Evaluate with Metrics</h4><p>MAE, MSE, RMSE tell you the average error size. R² tells you how much of the variance is explained (closer to 1 = better).</p></div>
   </div>
 
   <!-- AVAILABLE BUILT-IN DATASETS TABLE -->
