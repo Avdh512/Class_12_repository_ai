@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ICT Skills | Class XII Employability Skills</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<nav>
+  <a href="index.html" style="text-decoration:none;color:inherit;font-size:.72rem;font-weight:700;flex-shrink:0;border:1.5px solid rgba(20,20,20,.35);border-radius:999px;padding:.28rem .8rem;margin-right:.5rem;">← Home</a>
+  <div class="nav-logo">ES · Unit 03</div>
+  <div class="nav-links"><a href="#overview">Overview</a><a href="#spreadsheet">Sheets</a><a href="#formulas">Formulas</a><a href="#advanced">Data</a><a href="#presentations">Slides</a><a href="#safety">Safety</a><a href="#assessment">Quiz</a></div>
+  <div class="nav-fade"></div>
+  <div class="toggle-wrap"><span class="tlabel" id="tlbl">Day</span><div class="tbtn" onclick="toggleTheme()"></div><span id="tico">☀️</span></div>
+</nav>
+
+<section class="hero"><div class="hero-inner">
+  <div class="badge">Employability Skills · Unit 03 · Class XII · CBSE</div>
+  <h1><span>Information &</span><br>Communication</h1>
+  <p>Master spreadsheets and presentations — the two everyday ICT tools — and learn the habits that keep your data and your audience safe.</p>
+  <div class="chips"><a href="#overview" class="chip">Overview</a><a href="#spreadsheet" class="chip">Spreadsheet</a><a href="#formulas" class="chip">Formulas</a><a href="#advanced" class="chip">Charts</a><a href="#presentations" class="chip">Slides</a><a href="#safety" class="chip">Safety</a><a href="#assessment" class="chip">Assessment</a></div>
+</div></section>
+
+<section class="topic" id="overview"><div class="container">
+  <div class="s-tag">Unit 3 · Overview</div>
+  <div class="s-title">ICT Skills</div>
+  <div class="s-intro">Information and Communication Technology (ICT) is the set of <strong>digital tools used to create, store, process and share information</strong>. In the workplace, the two everyday ICT tools are the <strong>spreadsheet</strong> (LibreOffice Calc) and the <strong>presentation</strong> (LibreOffice Impress).</div>
+<div class="cards"><div class="card"><div class="icon">📊</div><h4>Spreadsheets</h4><p>Store records, calculate totals, analyse data and turn numbers into charts.</p></div><div class="card"><div class="icon">🎤</div><h4>Presentations</h4><p>Plan, design and deliver ideas to an audience with slides, images and charts.</p></div><div class="card"><div class="icon">🧠</div><h4>Digital citizenship</h4><p>Use passwords, backups and netiquette responsibly and safely.</p></div></div>
+<div class="ig"><div class="ic"><h4>Why employers care</h4><ul><li>Maintain accurate records</li><li>Analyse data before decisions</li><li>Present ideas clearly</li><li>Work faster with formulas and templates</li></ul></div><div class="ic"><h4>Tools you will use</h4><ul><li>LibreOffice Calc — spreadsheets</li><li>LibreOffice Impress — slides</li><li>Microsoft Excel / PowerPoint equivalents</li><li>PDF export for sharing</li></ul></div></div>
+</div></section>
+
+<section class="topic" id="spreadsheet"><div class="container">
+  <div class="s-tag">Session 1 · Getting started</div>
+  <div class="s-title">The spreadsheet, decoded</div>
+  <div class="s-intro">A <strong>spreadsheet</strong> is an electronic document that stores data in a grid and performs calculations like an expense sheet. The whole file is a <strong>workbook</strong>; each page inside it is a <strong>worksheet</strong>.</div>
+<div class="tw"><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td>Workbook</td><td>The complete file; it can hold one or more worksheets.</td></tr><tr><td>Worksheet</td><td>One page of rows and columns inside the workbook.</td></tr><tr><td>Row</td><td>Horizontal arrangement of cells, numbered 1, 2, 3…</td></tr><tr><td>Column</td><td>Vertical arrangement of cells, named A, B, C…</td></tr><tr><td>Cell</td><td>Box where a row and column meet; the basic unit of data.</td></tr><tr><td>Cell reference</td><td>A cell's address — column letter + row number, e.g. B3.</td></tr><tr><td>Formula bar</td><td>Shows and edits the contents of the selected cell.</td></tr><tr><td>Name box</td><td>Shows the address of the active cell and jumps to a named range.</td></tr><tr><td>Range</td><td>A block of cells such as A1:D10.</td></tr></tbody></table></div>
+<h3 class="sh">Starting LibreOffice Calc</h3>
+<div class="steps"><div class="step"><div class="step-num">1</div><div class="step-body"><h5>Open Calc</h5><p>Start → type <em>LibreOffice Calc</em> → select it from the search results. A blank sheet opens.</p></div></div><div class="step"><div class="step-num">2</div><div class="step-body"><h5>Save first</h5><p>File → Save As → give a clear name and choose .ods (or .xlsx).</p></div></div><div class="step"><div class="step-num">3</div><div class="step-body"><h5>Enter data</h5><p>Click a cell, type the value, press Enter. Use Tab to move right.</p></div></div></div>
+<div class="note"><strong>Remember:</strong> ODS is the default LibreOffice format; save as XLSX when you must share with Microsoft Excel users.</div>
+</div></section>
+
+<section class="topic" id="formulas"><div class="container">
+  <div class="s-tag">Session 2 · Working with data</div>
+  <div class="s-title">Formulas and functions</div>
+  <div class="s-intro">Every formula starts with <strong>=</strong>. A formula can use numbers, cell references (<strong>A2</strong>), <strong>arithmetic operators</strong> and <strong>functions</strong>. Change an input cell and every dependent formula updates automatically.</div>
+<div class="tw"><table><thead><tr><th>Operator / function</th><th>What it does</th><th>Example</th></tr></thead><tbody><tr><td>+  −  *  /</td><td>Add, subtract, multiply, divide</td><td>=B2+C2</td></tr><tr><td>^</td><td>Raise to a power</td><td>=B2^2</td></tr><tr><td>SUM</td><td>Adds a range</td><td>=SUM(B2:B10)</td></tr><tr><td>AVERAGE</td><td>Mean of a range</td><td>=AVERAGE(B2:B10)</td></tr><tr><td>MAX / MIN</td><td>Largest / smallest value</td><td>=MAX(B2:B10)</td></tr><tr><td>COUNT / COUNTA</td><td>Counts numbers / non-empty cells</td><td>=COUNT(B2:B10)</td></tr><tr><td>IF</td><td>Chooses between two results</td><td>=IF(B2>=40,"Pass","Fail")</td></tr><tr><td>CONCATENATE / &</td><td>Joins text</td><td>=A2&" "&B2</td></tr></tbody></table></div>
+<h3 class="sh">Types of data you can enter</h3>
+<div class="cards"><div class="card"><div class="icon">🔤</div><h4>Text</h4><p>Names, labels, addresses. Text aligns left by default.</p></div><div class="card"><div class="icon">🔢</div><h4>Numbers</h4><p>Marks, prices, quantities. Numbers align right so totals work.</p></div><div class="card"><div class="icon">🧮</div><h4>Formulas</h4><p>Start with = and recalculate when data changes.</p></div></div>
+<h3 class="sh">Formatting that makes data readable</h3>
+<div class="ic"><h4>Use these tools</h4><ul><li>Bold headings and cell borders</li><li>Number, currency and percentage formats</li><li>Merge &amp; centre for titles</li><li>Wrap text for long labels</li><li>Freeze the header row</li><li>Sort A→Z or filter to focus on rows</li></ul></div>
+<div class="warn"><strong>Common mistake:</strong> typing a number with a currency symbol or an apostrophe turns it into text, so SUM ignores it. Keep numeric cells numeric.</div>
+</div></section>
+
+<section class="topic" id="advanced"><div class="container">
+  <div class="s-tag">Session 3 · Spreadsheets at work</div>
+  <div class="s-title">Sort, chart and share</div>
+  <div class="s-intro">Once the data is clean, spreadsheets become decision tools: sort and filter it, summarise it with charts, and print or export only what the reader needs.</div>
+<h3 class="sh">From raw rows to a chart</h3>
+<div class="steps"><div class="step"><div class="step-num">1</div><div class="step-body"><h5>Select the table</h5><p>Click any cell inside the data and confirm the header row is complete.</p></div></div><div class="step"><div class="step-num">2</div><div class="step-body"><h5>Sort or filter</h5><p>Data → Sort for order; Data → AutoFilter for a dropdown on each column.</p></div></div><div class="step"><div class="step-num">3</div><div class="step-body"><h5>Summarise</h5><p>Add totals with SUM or AVERAGE below the data, or use Pivot Table for groups.</p></div></div><div class="step"><div class="step-num">4</div><div class="step-body"><h5>Insert a chart</h5><p>Select the range → Insert → Chart → choose Column, Bar, Line or Pie.</p></div></div><div class="step"><div class="step-num">5</div><div class="step-body"><h5>Print / export</h5><p>Format → Page Style for orientation; File → Export as PDF for sharing.</p></div></div></div>
+<div class="tw"><table><thead><tr><th>Task</th><th>Where to find it</th></tr></thead><tbody><tr><td>Freeze header row</td><td>View → Freeze Rows and Columns</td></tr><tr><td>Conditional formatting</td><td>Format → Conditional → Manage</td></tr><tr><td>Data validation</td><td>Data → Validity</td></tr><tr><td>Page orientation</td><td>Format → Page Style → Page</td></tr><tr><td>Export PDF</td><td>File → Export as PDF</td></tr></tbody></table></div>
+</div></section>
+
+<section class="topic" id="presentations"><div class="container">
+  <div class="s-tag">Session 4 · Presentation software</div>
+  <div class="s-title">Slides that explain, not decorate</div>
+  <div class="s-intro">A <strong>presentation</strong> is a sequence of slides used to explain an idea to an audience. Good slides carry <strong>one message each</strong>: a short title, a few words, one supporting visual.</div>
+<h3 class="sh">Views in Impress</h3>
+<div class="tw"><table><thead><tr><th>View</th><th>Best for</th></tr></thead><tbody><tr><td>Normal</td><td>Writing and editing one slide at a time.</td></tr><tr><td>Outline</td><td>Planning the whole story as headings and bullets.</td></tr><tr><td>Slide Sorter</td><td>Reordering and checking the flow of all slides.</td></tr><tr><td>Notes</td><td>Adding speaker notes you read while presenting.</td></tr><tr><td>Slide Show</td><td>Full-screen delivery to the audience.</td></tr></tbody></table></div>
+<h3 class="sh">A simple build order</h3>
+<div class="steps"><div class="step"><div class="step-num">1</div><div class="step-body"><h5>Outline the story</h5><p>Write the opening, 3–5 key points and a closing call to action.</p></div></div><div class="step"><div class="step-num">2</div><div class="step-body"><h5>Pick a layout</h5><p>Title slide → title + content → two-content → section header.</p></div></div><div class="step"><div class="step-num">3</div><div class="step-body"><h5>Add content</h5><p>Insert text boxes, images, shapes, tables and charts; keep fonts consistent.</p></div></div><div class="step"><div class="step-num">4</div><div class="step-body"><h5>Add motion sparingly</h5><p>One transition style for the deck; animations only to reveal a point.</p></div></div><div class="step"><div class="step-num">5</div><div class="step-body"><h5>Rehearse</h5><p>Use Presenter Console; check timings, spelling and that every slide is readable.</p></div></div></div>
+<div class="hl"><strong>Design rule:</strong> if a slide needs to be read word-for-word, it belongs in a handout, not on the screen. Aim for 6 words per line and 6 lines per slide.</div>
+<div class="note"><strong>Save &amp; share:</strong> save the editable .odp file, then export a PDF or show file so the layout cannot shift on another computer.</div>
+</div></section>
+
+<section class="topic" id="safety"><div class="container">
+  <div class="s-tag">Everyday digital skills</div>
+  <div class="s-title">Work safely and smartly</div>
+  <div class="s-intro">ICT skills include looking after the data and the people behind it. A few habits prevent most workplace disasters.</div>
+<div class="ig"><div class="ic"><h4>Protect your work</h4><ul><li>Save every 10–15 minutes (Ctrl+S)</li><li>Keep a backup in cloud + local storage</li><li>Name files clearly with dates</li><li>Use strong, unique passwords</li></ul></div><div class="ic"><h4>Protect others</h4><ul><li>Do not share personal data without consent</li><li>Respect copyright when using images</li><li>Write politely — netiquette applies at work</li><li>Log out of shared computers</li></ul></div></div>
+<div class="warn"><strong>Never</strong> send a spreadsheet with hidden personal data, and never reuse the same password across school and personal accounts.</div>
+</div></section>
+
+<section class="topic" id="assessment"><div class="container">
+  <div class="s-tag">Check your progress</div>
+  <div class="s-title">Quick assessment</div>
+  <div class="aw">
+    <div class="a-title">Test yourself</div>
+    <div class="a-sub">8 multiple-choice questions · tap an option to check it instantly</div>
+    <div class="qlabel">Section A · Multiple choice</div>
+    <div class="mcq" id="mcq1">
+  <div class="mcq-q"><em>Q1.</em> A spreadsheet is best described as…</div>
+  <div class="opts"><div class="opt" onclick="pick('mcq1',this,false)"><span class="ltr">A</span> a drawing tool</div><div class="opt" onclick="pick('mcq1',this,true)"><span class="ltr">B</span> an electronic document for data and calculations</div><div class="opt" onclick="pick('mcq1',this,false)"><span class="ltr">C</span> a slide show</div><div class="opt" onclick="pick('mcq1',this,false)"><span class="ltr">D</span> a web browser</div></div>
+</div><div class="mcq" id="mcq2">
+  <div class="mcq-q"><em>Q2.</em> The address B3 refers to…</div>
+  <div class="opts"><div class="opt" onclick="pick('mcq2',this,false)"><span class="ltr">A</span> row B, column 3</div><div class="opt" onclick="pick('mcq2',this,true)"><span class="ltr">B</span> column B, row 3</div><div class="opt" onclick="pick('mcq2',this,false)"><span class="ltr">C</span> cell 3 of sheet B</div><div class="opt" onclick="pick('mcq2',this,false)"><span class="ltr">D</span> a named range</div></div>
+</div><div class="mcq" id="mcq3">
+  <div class="mcq-q"><em>Q3.</em> Which formula adds the values in B2 to B10?</div>
+  <div class="opts"><div class="opt" onclick="pick('mcq3',this,false)"><span class="ltr">A</span> =ADD(B2:B10)</div><div class="opt" onclick="pick('mcq3',this,true)"><span class="ltr">B</span> =SUM(B2:B10)</div><div class="opt" onclick="pick('mcq3',this,false)"><span class="ltr">C</span> B2+B10</div><div class="opt" onclick="pick('mcq3',this,false)"><span class="ltr">D</span> =TOTAL(B2..B10)</div></div>
+</div><div class="mcq" id="mcq4">
+  <div class="mcq-q"><em>Q4.</em> The default file format of LibreOffice Calc is…</div>
+  <div class="opts"><div class="opt" onclick="pick('mcq4',this,false)"><span class="ltr">A</span> .xlsx</div><div class="opt" onclick="pick('mcq4',this,false)"><span class="ltr">B</span> .csv</div><div class="opt" onclick="pick('mcq4',this,true)"><span class="ltr">C</span> .ods</div><div class="opt" onclick="pick('mcq4',this,false)"><span class="ltr">D</span> .ppt</div></div>
+</div><div class="mcq" id="mcq5">
+  <div class="mcq-q"><em>Q5.</em> Which function finds the highest mark?</div>
+  <div class="opts"><div class="opt" onclick="pick('mcq5',this,true)"><span class="ltr">A</span> =MAX(B2:B10)</div><div class="opt" onclick="pick('mcq5',this,false)"><span class="ltr">B</span> =HIGH(B2:B10)</div><div class="opt" onclick="pick('mcq5',this,false)"><span class="ltr">C</span> =TOP(B2:B10)</div><div class="opt" onclick="pick('mcq5',this,false)"><span class="ltr">D</span> =SUM(B2:B10)</div></div>
+</div><div class="mcq" id="mcq6">
+  <div class="mcq-q"><em>Q6.</em> A chart is inserted from the…</div>
+  <div class="opts"><div class="opt" onclick="pick('mcq6',this,false)"><span class="ltr">A</span> Format menu</div><div class="opt" onclick="pick('mcq6',this,true)"><span class="ltr">B</span> Insert menu</div><div class="opt" onclick="pick('mcq6',this,false)"><span class="ltr">C</span> View menu</div><div class="opt" onclick="pick('mcq6',this,false)"><span class="ltr">D</span> Tools menu</div></div>
+</div><div class="mcq" id="mcq7">
+  <div class="mcq-q"><em>Q7.</em> Which view is best for reordering slides?</div>
+  <div class="opts"><div class="opt" onclick="pick('mcq7',this,false)"><span class="ltr">A</span> Normal</div><div class="opt" onclick="pick('mcq7',this,false)"><span class="ltr">B</span> Outline</div><div class="opt" onclick="pick('mcq7',this,true)"><span class="ltr">C</span> Slide Sorter</div><div class="opt" onclick="pick('mcq7',this,false)"><span class="ltr">D</span> Notes</div></div>
+</div><div class="mcq" id="mcq8">
+  <div class="mcq-q"><em>Q8.</em> The best slide design rule is…</div>
+  <div class="opts"><div class="opt" onclick="pick('mcq8',this,false)"><span class="ltr">A</span> fill every slide with text</div><div class="opt" onclick="pick('mcq8',this,true)"><span class="ltr">B</span> one message per slide</div><div class="opt" onclick="pick('mcq8',this,false)"><span class="ltr">C</span> use ten fonts</div><div class="opt" onclick="pick('mcq8',this,false)"><span class="ltr">D</span> animate every bullet</div></div>
+</div>
+    <div class="spanel"><div><div class="snum" id="scoreNum">0 / 8</div><div class="stxt">Your score</div></div><button class="sbtn" onclick="resetAll()">Reset quiz</button></div>
+    <div class="qlabel">Section B · Short answer</div>
+    <div class="qa">
+  <div class="qa-q"><em>Q1.</em> Differentiate between a workbook and a worksheet.</div>
+  <button class="rbtn" onclick="toggleAns('ans1')">Show answer</button>
+  <div class="ans" id="ans1">A <strong>workbook</strong> is the complete spreadsheet file, containing one or more pages. A <strong>worksheet</strong> is a single page of rows and columns inside that workbook.</div>
+</div><div class="qa">
+  <div class="qa-q"><em>Q2.</em> Why should a formula use cell references instead of typed numbers?</div>
+  <button class="rbtn" onclick="toggleAns('ans2')">Show answer</button>
+  <div class="ans" id="ans2">Cell references make the sheet <strong>dynamic</strong>: change an input and every dependent total, average or chart updates automatically. Typed numbers would need manual correction.</div>
+</div><div class="qa">
+  <div class="qa-q"><em>Q3.</em> List three formatting choices that improve a spreadsheet.</div>
+  <button class="rbtn" onclick="toggleAns('ans3')">Show answer</button>
+  <div class="ans" id="ans3">Bold header row, cell borders and number/currency formatting; also merged titles, wrapped text and frozen header rows.</div>
+</div><div class="qa">
+  <div class="qa-q"><em>Q4.</em> Give three habits that keep digital work safe.</div>
+  <button class="rbtn" onclick="toggleAns('ans4')">Show answer</button>
+  <div class="ans" id="ans4">Save often, keep a backup in two places, use strong unique passwords, respect personal data and copyright, and log out of shared machines.</div>
+</div>
+  </div>
+</div></section>
+
+<footer><p>Employability Skills · Unit 03 · ICT Skills · <span>Class XII · CBSE</span> · built from the NCERT textbook</p></footer>
+
+<script>
+let isDay = true;
+function toggleTheme(){
+  isDay = !isDay;
+  document.documentElement.setAttribute('data-theme', isDay ? 'day' : 'night');
+  document.getElementById('tlbl').textContent = isDay ? 'Day' : 'Night';
+  document.getElementById('tico').textContent = isDay ? '☀️' : '🌙';
+}
+let score = 0;
+function pick(id, el, correct){
+  const box = document.getElementById(id);
+  if (box.dataset.done) return;
+  box.dataset.done = '1';
+  box.querySelectorAll('.opt').forEach(o => o.style.pointerEvents = 'none');
+  el.classList.add(correct ? 'correct' : 'wrong');
+  if (correct) score++;
+  document.getElementById('scoreNum').textContent = score + ' / 8';
+}
+function toggleAns(id){ document.getElementById(id).classList.toggle('show'); }
+function resetAll(){
+  score = 0;
+  document.getElementById('scoreNum').textContent = '0 / 8';
+  document.querySelectorAll('.mcq').forEach(b => {
+    delete b.dataset.done;
+    b.querySelectorAll('.opt').forEach(o => { o.classList.remove('correct', 'wrong'); o.style.pointerEvents = ''; });
+  });
+  document.querySelectorAll('.ans').forEach(a => a.classList.remove('show'));
+}
+</script>
+</body>
+</html>
