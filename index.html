@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Artificial Intelligence Repository — by Avdhesh | Class XII</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Outfit:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<title>Artificial Intelligence Repository — by F4kePi7A | Class XII</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <style>
 /* ═══════════════════════════════════════════
    DESIGN TOKENS — DAY / NIGHT
@@ -547,6 +547,7 @@ footer strong{color:var(--accent);}
   nav{padding:0 1.2rem;}
 }
 </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 <!-- ═══ SKY ATMOSPHERE ═══ -->
@@ -576,7 +577,7 @@ footer strong{color:var(--accent);}
     <a href="#units" class="nav-link">Units</a>
     <a href="#employability" class="nav-link">Employability</a>
     <a href="#quizzes" class="nav-link">Quizzes</a>
-    <a href="assessment.html" class="nav-link nav-assess">📝 Assessments</a>
+    <a href="assessment.html" class="nav-link nav-assess">Assessments</a>
     <div class="toggle-wrap">
       <span class="tlabel" id="tlbl">Day</span>
       <div class="tbtn" onclick="toggleTheme()" role="button" aria-label="Toggle day/night"></div>
@@ -589,7 +590,7 @@ footer strong{color:var(--accent);}
   <div class="hero-inner">
     <div class="badge">CBSE · Class XII · Artificial Intelligence · Code 843</div>
     <h1>Artificial<br><em>Intelligence</em><br>Repository</h1>
-    <p class="by-line">Curated by <strong>Avdhesh</strong></p>
+    <p class="by-line">Curated by <strong>F4kePi7A</strong></p>
     <p class="hero-desc">Your complete interactive guide to Class XII AI & Employability Skills — study notes, in-depth chapter guides, and chapter-wise quizzes all in one place.</p>
     <div class="subject-code">📚 Subject Code: 843 · All 8 AI Units · Employability Skills</div>
   </div>
@@ -799,7 +800,7 @@ footer strong{color:var(--accent);}
 <!-- ═══ FOOTER ═══ -->
 <footer>
   <p><strong>Class XII · Artificial Intelligence · Subject Code 843 · CBSE</strong></p>
-  <p class="footer-mono">AI + Employability Skills Repository by <strong>Avdhesh</strong> — 8 AI Units · 5 ES Units</p>
+  <p class="footer-mono">AI + Employability Skills Repository by <strong>F4kePi7A</strong> — 8 AI Units · 5 ES Units</p>
 </footer>
 <script>
 /* ════════════════════════════════════
@@ -958,11 +959,11 @@ buildOrbital();
    ES ORBITAL ENGINE
 ════════════════════════════════════ */
 const ES_UNITS = [
-  { id:'es1', label:'ES 01', title:'Communication Skills', date:'Listening & Language', emoji:'🗣️', color:'#e879a0', status:'completed', energy:100, desc:'Active listening (RESPECT model), parts of speech, writing sentences — active/passive voice and four sentence types.', related:['es2'], link:'es_unit1_communication_skills.html' },
-  { id:'es2', label:'ES 02', title:'Self-management', date:'Goals & Mindset', emoji:'🎯', color:'#06b6d4', status:'completed', energy:100, desc:'Motivation, positive attitude, SMART goal-setting, result orientation, self-awareness and the Big Five personality model.', related:['es1','es3'], link:'es_unit2_self_management_skills.html' },
-  { id:'es3', label:'ES 03', title:'ICT Skills', date:'Spreadsheets & Slides', emoji:'💻', color:'#f59e0b', status:'pending', energy:0, desc:'LibreOffice Calc for spreadsheets and LibreOffice Impress for presentations — data entry, formulas, formatting, shapes and images.', related:['es2','es4'], link:'#' },
-  { id:'es4', label:'ES 04', title:'Entrepreneurship', date:'Business & Startups', emoji:'🚀', color:'#8b5cf6', status:'pending', energy:0, desc:'Entrepreneurship concepts, types of entrepreneurs, opportunity identification, startups, initiative and organisational skills.', related:['es3','es5'], link:'#' },
-  { id:'es5', label:'ES 05', title:'Green Skills', date:'Sustainability', emoji:'🌱', color:'#10b981', status:'pending', energy:0, desc:'Green jobs in agriculture, transport, solar/wind energy, eco-tourism, construction and solid waste management.', related:['es4'], link:'#' },
+  { id:'es1', label:'ES 01', title:'Communication Skills', date:'Listening & Language', emoji:'🗣️', color:'#2F5BD8', status:'completed', energy:100, desc:'Active listening (RESPECT model), parts of speech, writing sentences — active/passive voice and four sentence types.', related:['es2'], link:'es_unit1_communication_skills.html' },
+  { id:'es2', label:'ES 02', title:'Self-management', date:'Goals & Mindset', emoji:'🎯', color:'#0E7C4A', status:'completed', energy:100, desc:'Motivation, positive attitude, SMART goal-setting, result orientation, self-awareness and the Big Five personality model.', related:['es1','es3'], link:'es_unit2_self_management_skills.html' },
+  { id:'es3', label:'ES 03', title:'ICT Skills', date:'Spreadsheets & Slides', emoji:'💻', color:'#B4813F', status:'completed', energy:100, desc:'LibreOffice Calc for spreadsheets and LibreOffice Impress for presentations — data entry, formulas, formatting, shapes and images.', related:['es2','es4'], link:'es_unit3_ict_skills.html' },
+  { id:'es4', label:'ES 04', title:'Entrepreneurship', date:'Business & Startups', emoji:'🚀', color:'#6D4AFF', status:'completed', energy:100, desc:'Entrepreneurship concepts, types of entrepreneurs, barriers, attitudes, competencies, opportunity identification and startups.', related:['es3','es5'], link:'es_unit4_entrepreneurship_skills.html' },
+  { id:'es5', label:'ES 05', title:'Green Skills', date:'Sustainability', emoji:'🌱', color:'#0E7C4A', status:'completed', energy:100, desc:'Green jobs in agriculture, transport, solar/wind energy, eco-tourism, construction and solid waste management — and why they matter.', related:['es4'], link:'es_unit5_green_skills.html' },
 ];
 let esAngle = 120;
 let esAutoRotate = true;
@@ -1247,7 +1248,7 @@ function showResult(id){
   document.getElementById(`ring-${id}`).textContent = `${st.score}/${total}`;
   const medal = pct>=90?'🏆 Outstanding!':pct>=70?'🎯 Great Work!':pct>=50?'👍 Good Effort!':'📚 Keep Revising';
   document.getElementById(`rtitle-${id}`).textContent = medal;
-  document.getElementById(`rsub-${id}`).textContent = `You scored ${st.score} out of ${total} (${pct}%). ${pct>=70?'Excellent work, Avdhesh!':'Review the chapter notes and try again!'}`;
+  document.getElementById(`rsub-${id}`).textContent = `You scored ${st.score} out of ${total} (${pct}%). ${pct>=70?'Excellent work, F4kePi7A!':'Review the chapter notes and try again!'}`;
 }
 function retry(id){ buildQuiz(id); }
 function switchQ(id,btn){
