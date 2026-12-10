@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Assessments — Class XII AI · MRIS-14</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Outfit:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <style>
 :root{--tr:1.2s cubic-bezier(.4,0,.2,1);}
 [data-theme="day"]{
@@ -180,6 +180,7 @@ footer strong{color:var(--accent);}
   .la-top{flex-wrap:wrap;}
 }
 </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 
@@ -218,7 +219,7 @@ footer strong{color:var(--accent);}
 
 <footer>
   <p><strong>Class XII · Artificial Intelligence · Subject Code 843 · CBSE · MRIS-14</strong></p>
-  <p style="margin-top:.3rem;font-family:'DM Mono',monospace;font-size:.72rem;">Assessments by Avdhesh — All 8 Units</p>
+  <p style="margin-top:.3rem;font-family:'DM Mono',monospace;font-size:.72rem;">Assessments by F4kePi7A — All 8 Units</p>
 </footer>
 
 <script>
@@ -757,7 +758,7 @@ function showMCQResult(cid){
   document.getElementById(`rring-${cid}`).textContent = `${st.score}/20`;
   const medal = pct>=90?'🏆 Outstanding!':pct>=75?'🎯 Excellent!':pct>=60?'👍 Good Work!':pct>=40?'📚 Keep Practising':'🔄 Review & Retry';
   document.getElementById(`rtitle-${cid}`).textContent = medal;
-  document.getElementById(`rsub-${cid}`).textContent = `Score: ${st.score}/20 (${pct}%). ${pct>=75?'Great understanding of this unit!':'Revise the chapter notes and try again, Avdhesh!'}`;
+  document.getElementById(`rsub-${cid}`).textContent = `Score: ${st.score}/20 (${pct}%). ${pct>=75?'Great understanding of this unit!':'Revise the chapter notes and try again, F4kePi7A!'}`;
   r.scrollIntoView({behavior:'smooth',block:'center'});
 }
 
